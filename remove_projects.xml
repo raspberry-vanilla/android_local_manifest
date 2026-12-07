@@ -4,7 +4,6 @@
   <remove-project name="device/amlogic/yukawa-kernel" />
   <remove-project name="device/google/common/etm" />
   <remove-project name="device/google/contexthub" />
-  <remove-project name="device/google/trout" />
   <remove-project name="device/linaro/dragonboard" />
   <remove-project name="device/linaro/dragonboard-kernel" />
   <remove-project name="device/linaro/hikey" />
