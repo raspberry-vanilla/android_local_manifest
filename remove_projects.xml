@@ -23,5 +23,9 @@
   <remove-project name="platform/hardware/telink/atv/refDesignRcu" />
   <remove-project name="platform/hardware/ti/am57x" />
   <remove-project name="platform/prebuilts/clang/host/darwin-x86" />
+  <remove-project name="platform/prebuilts/clang/host/linux-arm64" />
   <remove-project name="platform/prebuilts/go/darwin-x86" />
+  <remove-project name="platform/prebuilts/go/linux-arm64" />
+  <remove-project name="platform/prebuilts/rust-toolchain/darwin" />
+  <remove-project name="platform/prebuilts/rust-toolchain/linux-arm64" />
 </manifest>
